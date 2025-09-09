@@ -2,8 +2,17 @@ review:
   enabled: true
   approve_on_pass: false
   request_changes_on_fail: true
+  goals:
+    - Enforce project-specific coding standards
+    - Ensure security best practices are followed
+    - Verify tests are included for new features
+    - Check for performance pitfalls
+  guidelines_file: "PR_REVIEW_GUIDELINES.md"
+  # Review depth
+  depth: deep   # options: light | normal | deep
+  style: constructive # options: strict | constructive | lenient
   labels:
-    - "ai-review"
+    - "needs-review"
   ignore:
     - "docs/**"
     - "*.md"
