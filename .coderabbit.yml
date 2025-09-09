@@ -1,0 +1,14 @@
+review:
+  enabled: true
+  approve_on_pass: false
+  request_changes_on_fail: true
+  labels:
+    - "ai-review"
+  ignore:
+    - "docs/**"
+    - "*.md"
+
+rules:
+  complexity_threshold: 10
+  max_file_size_kb: 500
+  max_lines_per_function: 100
