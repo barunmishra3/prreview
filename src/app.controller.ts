@@ -12,7 +12,7 @@ export class AppController {
 
   @Get("/feature")
   feature(): string {
-    const x = 30
+    const x = 20
     return this.appService.getHello();
   }
 }
