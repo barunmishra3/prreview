@@ -9,4 +9,9 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+
+  @Get()
+  getHelloV2(): string {
+    return this.appService.getHello();
+  }
 }
