@@ -9,4 +9,10 @@ export class AppController {
   getHello(): string {
     return this.appService.getHello();
   }
+
+  @Get("/feature")
+  feature(): string {
+    const x = 40
+    return this.appService.getHello();
+  }
 }
